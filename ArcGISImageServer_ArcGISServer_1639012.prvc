@@ -1,0 +1,24 @@
+// ArcGISImageServer_ArcGISServer_1639012.prvc
+
+//Provision
+Provision ID=1A9BF572-7264-43A3-88F822649FF7A589
+Comment=
+
+
+// User Information
+First Name=Mary
+Last Name=Beaman
+Organization=City of Warsaw
+Department=
+Email=mbeaman@warsaw.in.gov
+Address 1=794 W Center St
+City=Warsaw
+State/Province=IN
+Location Code=US
+Location=US
+Zip/Postal Code=46580
+Phone Number=5744538632
+// Version=12.1
+
+// Features and authorization numbers
+Image Server=ECP110672217
